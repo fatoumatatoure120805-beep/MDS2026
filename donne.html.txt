@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma première page HTML</title>
+</head>
+<body>
+
+    <h1>Bienvenue sur ma page web</h1>
+
+    <h2>À propos de moi</h2>
+    <p>Je suis étudiante en Master 1 Data Science.</p>
+
+    <h2>Mes compétences</h2>
+    <ul>
+        <li>Python</li>
+        <li>HTML et CSS</li>
+        <li>JavaScript</li>
+        <li>Base de données</li>
+    </ul>
+
+    <h2>Mes objectifs</h2>
+    <p>Apprendre, pratiquer et développer mes compétences en informatique.</p>
+
+</body>
+</html>
