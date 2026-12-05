@@ -11,6 +11,7 @@
     <h1>Bienvenue sur ma page web</h1>
 
     <h2>À propos de moi</h2>
+    <h3>À changement de programmase</h3>
     <p>Je suis étudiante en Master 1 Data Science.</p>
 
     <h2>Mes compétences</h2>
